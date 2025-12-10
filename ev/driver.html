@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Ebus — Driver Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Driver Dashboard</h1>
+    
+    <div class="card">
+      <h3>1. Post Your Route</h3>
+      <input id="bus-number" placeholder="Bus Number (e.g., MH-12-3456)"/>
+      <input id="route-from" placeholder="From (Source)"/>
+      <input id="route-to" placeholder="To (Destination)"/>
+      <input id="bus-type" placeholder="Type (AC / Sleeper)"/>
+      <input id="contact" placeholder="Driver Contact Number"/>
+      <button id="btn-post">Post Bus Info</button>
+    </div>
+
+    <div class="card">
+      <h3>2. Share Live Location</h3>
+      <p>Status: <strong id="status-text">Offline</strong></p>
+      <p>Coordinates: <span id="loc-display">-</span></p>
+      <button id="btn-start" style="background:#43a047;">Start Sharing</button>
+      <button id="btn-stop" style="background:#e53935;" disabled>Stop Sharing</button>
+    </div>
+
+    <button id="btn-logout">Logout</button>
+  </div>
+
+  <script type="module" src="js/driver.js"></script>
+</body>
+</html>

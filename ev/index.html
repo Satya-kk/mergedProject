@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Ebus — Track</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+        <h1>Track Buses</h1>
+        <nav>
+             <a href="auth.html">Login / Register</a>
+        </nav>
+    </header>
+
+    <div class="card">
+      <h3>Search Routes</h3>
+      <input id="search-from" placeholder="From (e.g., Station A)"/>
+      <input id="search-to" placeholder="To (e.g., Station B)"/>
+      <button id="btn-search">Search</button>
+    </div>
+
+    <div class="card">
+      <h3>Results</h3>
+      <ul id="results-list">
+        <li>No search results yet.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="track-card" style="display:none; border-left: 5px solid #1565c0;">
+      <h3>Tracking Bus: <span id="track-title">...</span></h3>
+      <p><strong>Location:</strong> <span id="track-loc">Waiting for updates...</span></p>
+      <p><strong>ETA:</strong> <span id="track-eta">Calculating...</span></p>
+      <button id="btn-stop-track" style="background:#e53935;">Stop Tracking</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

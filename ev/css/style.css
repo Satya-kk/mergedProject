@@ -1,0 +1,18 @@
+/* css/styles.css */
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f4f7fb; color:#333; margin:0; padding:20px;}
+.container { max-width:800px; margin: 0 auto;}
+h1, h2, h3 { margin-top: 0; color: #2c3e50; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+
+.card { background: #fff; padding:20px; margin:15px 0; border-radius:8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+.small { max-width:400px; margin:20px auto;}
+
+input, select { display:block; margin:10px 0; padding:10px; width:100%; box-sizing:border-box; border: 1px solid #ddd; border-radius: 4px;}
+button { padding:10px 15px; margin-top:5px; cursor:pointer; background-color: #1565c0; color: white; border: none; border-radius: 4px; font-size: 1rem; }
+button:hover { background-color: #0d47a1; }
+button:disabled { background-color: #ccc; cursor: not-allowed; }
+
+ul { list-style:none; padding:0;}
+li { padding:12px; border-bottom:1px solid #eee; display: flex; justify-content: space-between; align-items: center;}
+a { color:#1565c0; text-decoration: none; }
+a:hover { text-decoration: underline; }

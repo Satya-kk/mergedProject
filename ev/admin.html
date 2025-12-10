@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Ebus — Admin</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Admin Dashboard</h1>
+    
+    <div class="card">
+      <h3>Create New Driver</h3>
+      <input id="drv-name" placeholder="Driver Name"/>
+      <input id="drv-email" placeholder="Driver Email"/>
+      <input id="drv-pass" placeholder="Password" type="password"/>
+      <button id="btn-create-driver">Create Driver Account</button>
+    </div>
+
+    <div class="card">
+      <h3>Active Fleet</h3>
+      <button onclick="location.reload()">Refresh List</button>
+      <ul id="buses-list"></ul>
+    </div>
+
+    <button id="btn-logout">Logout</button>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

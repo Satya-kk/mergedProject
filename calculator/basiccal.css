@@ -1,0 +1,126 @@
+body{
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff4e2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.calculator{
+    background-color: #fff1dc;
+    border-radius: 20px;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    width: 320px;
+    overflow: hidden;
+    position: relative;
+}
+.calculator::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(135deg,rgba(255,255,255,0.1)1px,transparent 1px);
+    background-size: 20px 20px;
+    pointer-events: none;
+    z-index: 0;
+}
+.screen{
+    position: relative;
+    z-index: 1;
+}
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+/* switch dark sentance modify */
+.toggle-label{
+    font-size: 12px;
+    color: #362905;
+}
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 38px;
+    height: 20px;
+}
+.switch input{
+    opacity: 0;
+    width: 0px;
+    height: 0px;
+}
+.slider{
+    position: absolute;
+    cursor: pointer;
+    margin: 0;
+    background-color: #ccc;
+    border-radius: 20px;
+}
+.slider:before{
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    top: 3px;
+    bottom: 2px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+input:checked + .slider{
+    background-attachment: #031625;
+}
+input:checked + .slider:before{
+    transform: translateX(18px);
+}
+.screen{
+    background-color: #fff4e2;
+    border-radius: 16px;
+}
+.display{
+    background-color: transparent;
+    padding: 15px;
+    border-bottom: 1px solid #ccc;
+    text-align: right;
+    min-height: 60px;
+    color: #362905;
+}
+#expression{
+    font-size: 18px;
+    opacity: 0.6;
+}
+#result{
+    font-size: 36px;
+    font-weight: bold;
+}
+.button{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+    padding: 20px 0px;
+}
+.btn{
+    background: linear-gradient(145deg,#f9c46b,#ccc);
+    border: none;
+    border-radius: 12px;
+    padding: 18px;
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.765);
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+.btn:active{
+    transform: scale(0.97);
+}
+.equal{
+    background-color: #ffcc00;
+    color: #000;
+    font-weight: bold;
+}

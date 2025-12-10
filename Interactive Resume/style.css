@@ -1,0 +1,75 @@
+header {
+  background-color: antiquewhite;
+}
+#head {
+  font-size: 35px;
+  justify-content: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4rem;
+  margin-top: 2rem;
+}
+h3 {
+  margin-left: 3.5rem;
+  font-size: 2rem;
+}
+
+nav {
+  /* position: fixed; */
+  /* position: absolute; */
+  position: relative;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-items: center;
+  align-items: center;
+  justify-content: space-between;
+}
+#side {
+  width: 20rem;
+  background-color: pink;
+}
+#main {
+  background-color: yellow;
+}
+#contact i {
+  font-size: 10%;
+}
+.profile:hover {
+  color: rgb(121, 86, 125);
+  font-size: 20px;
+}
+body {
+  /* display: flex; */
+  /* flex-direction: row; */
+}
+section {
+  display: flex;
+}
+#sam {
+  width: 50rem;
+  background-color: aqua;
+  font-size: 83%;
+}
+#inner {
+  margin-left: 3%;
+}
+#inner2 {
+  margin-left: 2.5%;
+}
+#kan {
+  background-color: bisque;
+}
+#inner2 div:hover {
+  font-size: 17px;
+  color: rgb(46, 28, 97);
+}
+#inner div:hover {
+  font-size: 15px;
+  color: rgb(40, 35, 56);
+}
+#head:hover {
+  transform: rotate(5deg);
+  padding-top: 20px;
+}
